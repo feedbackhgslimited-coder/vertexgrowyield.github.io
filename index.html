@@ -3,1350 +3,755 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vertex Grow &amp; Yield Global | AgroTech &amp; Digital Consulting</title>
-  <meta name="description" content="Vertex Grow & Yield Global bridges modern agricultural operations with verifiable data intelligence, buyer-ready web infrastructure, and institutional positioning across Nigeria and Africa." />
-  <meta name="keywords" content="AgroTech Consulting, Agribusiness Data Analytics, Agricultural Digital Transformation, Nigeria AgroTech, Vertex Grow and Yield Global" />
-  <meta property="og:title" content="Vertex Grow & Yield Global | AgroTech & Digital Consulting" />
-  <meta property="og:description" content="Building Data-Driven, Globally Competitive Agribusinesses through Yield Analytics, Digital Infrastructure & Institutional Positioning." />
+  <title>Vertex Grow &amp; Yield Global | Web Design, Digital Presence, Mobile Apps &amp; Business Intelligence</title>
+  <meta name="description" content="Vertex Grow &amp; Yield Global builds high-converting websites, WhatsApp ordering stores, installable mobile web apps (PWAs), Google Search indexing, and business intelligence solutions for companies and brands across every industry." />
+  <meta property="og:title" content="Vertex Grow &amp; Yield Global | Websites, Apps &amp; Business Intelligence for Every Brand" />
+  <meta property="og:description" content="We design and launch fast websites, WhatsApp commerce platforms, installable mobile apps, and data analytics systems for businesses across all industries." />
   <meta property="og:type" content="website" />
-
+  <meta property="og:url" content="https://feedbackhgslimited-coder.github.io/vertexgrowyield.github.io/" />
   <style>
     :root {
-      --bg-dark: #072617;
-      --bg-forest: #0B3B24;
-      --bg-forest-mid: #10492D;
-      --bg-cream: #F7F8F5;
-      --bg-white: #FFFFFF;
-      --gold: #C58B2A;
-      --gold-light: #DFAA48;
-      --gold-soft: rgba(197, 139, 42, 0.14);
-      --text-dark: #0E1F16;
-      --text-muted: #4A5D52;
-      --text-light: #F3F6F4;
-      --text-light-muted: #B8C9BF;
-      --border-light: #DCE3DE;
-      --border-dark: rgba(255, 255, 255, 0.12);
-      --shadow-sm: 0 4px 16px rgba(7, 38, 23, 0.06);
-      --shadow-md: 0 12px 32px rgba(7, 38, 23, 0.10);
-      --shadow-lg: 0 20px 48px rgba(7, 38, 23, 0.18);
-      --radius-sm: 6px;
-      --radius-md: 12px;
-      --radius-lg: 18px;
-      --max-width: 1180px;
+      --bg-deep: #0B1914;
+      --bg-surface: #11241D;
+      --bg-card: #162E25;
+      --bg-light: #F7F5F0;
+      --bg-light-card: #FFFFFF;
+      --text-light: #F5F7F6;
+      --text-muted-light: #B8C7C0;
+      --text-dark: #13221C;
+      --text-muted-dark: #4E6159;
+      --gold: #D4AF37;
+      --gold-bright: #F0C94D;
+      --emerald: #10B981;
+      --border-dark: rgba(212, 175, 55, 0.22);
+      --border-light: #E2DED5;
+      --radius: 16px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      color: var(--text-dark);
-      background-color: var(--bg-white);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-deep);
+      color: var(--text-light);
       line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Subtle Architectural Grid Background */
-    .grid-bg {
-      background-color: var(--bg-forest);
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-      background-size: 48px 48px;
-    }
+    a { text-decoration: none; color: inherit; }
 
     /* Navigation */
     header {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(7, 38, 23, 0.96);
-      backdrop-filter: blur(10px);
+      z-index: 1000;
+      background: rgba(11, 25, 20, 0.92);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-dark);
     }
-
-    .nav-inner {
+    .nav-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 76px;
       gap: 16px;
     }
-
     .brand {
       display: flex;
       align-items: center;
       gap: 12px;
-      color: var(--text-light);
-    }
-
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-
-    .brand-title {
       font-weight: 800;
-      font-size: 0.98rem;
-      letter-spacing: 0.04em;
-      color: #FFFFFF;
+      font-size: 1.08rem;
+      letter-spacing: 0.3px;
     }
-
-    .brand-sub {
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), #8C6D1F);
+      color: #0B1914;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+    }
+    .brand span small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--gold-bright);
+      letter-spacing: 0.8px;
       text-transform: uppercase;
-      color: var(--gold-light);
-      font-weight: 600;
     }
-
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
-      list-style: none;
+      gap: 22px;
+      font-size: 0.92rem;
+      color: var(--text-muted-light);
     }
-
-    .nav-links a {
-      color: var(--text-light-muted);
+    .nav-links a:hover { color: var(--gold-bright); }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #0B1914;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 999px;
       font-size: 0.9rem;
-      font-weight: 500;
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: #FFFFFF;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .btn {
+      border: none;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
-      justify-content: center;
       gap: 8px;
-      padding: 12px 22px;
-      border-radius: var(--radius-sm);
-      font-weight: 600;
-      font-size: 0.92rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-
-    .btn-gold {
-      background: var(--gold);
-      color: #FFFFFF;
-      box-shadow: 0 6px 18px rgba(197, 139, 42, 0.28);
-    }
-
     .btn-gold:hover {
-      background: var(--gold-light);
-      transform: translateY(-1px);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(212, 175, 55, 0.35);
     }
-
-    .btn-outline-light {
-      background: transparent;
-      color: #FFFFFF;
-      border-color: rgba(255, 255, 255, 0.28);
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s ease;
     }
+    .btn-outline:hover { background: rgba(212, 175, 55, 0.12); }
 
-    .btn-outline-light:hover {
-      border-color: var(--gold-light);
-      color: var(--gold-light);
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .btn-forest {
-      background: var(--bg-forest);
-      color: #FFFFFF;
-    }
-
-    .btn-forest:hover {
-      background: var(--bg-forest-mid);
-      transform: translateY(-1px);
-    }
-
-    .mobile-toggle {
-      display: none;
-      background: none;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      color: #FFFFFF;
-      padding: 8px 10px;
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      font-size: 1.1rem;
-    }
-
-    /* Hero Section */
+    /* Hero */
     .hero {
-      padding: 84px 0 92px;
-      color: var(--text-light);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-grid {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 68px 20px 60px;
       display: grid;
-      grid-template-columns: 1.25fr 0.85fr;
-      gap: 48px;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
       align-items: center;
     }
-
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gold-light);
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-dark);
+      color: var(--gold-bright);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
       margin-bottom: 18px;
     }
-
-    .eyebrow::before {
-      content: "";
-      width: 28px;
-      height: 2px;
-      background: var(--gold);
-      display: inline-block;
-    }
-
     .hero h1 {
       font-size: clamp(2.1rem, 4vw, 3.25rem);
-      font-weight: 800;
       line-height: 1.14;
-      color: #FFFFFF;
-      margin-bottom: 20px;
-      letter-spacing: -0.02em;
+      font-weight: 800;
+      margin-bottom: 18px;
+      letter-spacing: -0.5px;
     }
-
-    .hero h1 span {
-      color: var(--gold-light);
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold-bright);
     }
-
-    .hero p.lead {
-      font-size: 1.1rem;
-      color: var(--text-light-muted);
-      max-width: 620px;
-      margin-bottom: 32px;
-      line-height: 1.65;
+    .hero p {
+      color: var(--text-muted-light);
+      font-size: 1.06rem;
+      margin-bottom: 26px;
+      max-width: 600px;
     }
-
-    .hero-ctas {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 38px;
+      gap: 12px;
+      margin-bottom: 30px;
     }
-
-    .hero-trust-bar {
+    .trust-row {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      padding-top: 26px;
+      gap: 14px;
+      padding-top: 20px;
       border-top: 1px solid var(--border-dark);
     }
-
     .trust-item strong {
       display: block;
-      font-size: 1.05rem;
-      color: #FFFFFF;
-      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--gold-bright);
     }
-
     .trust-item span {
       font-size: 0.82rem;
-      color: var(--text-light-muted);
+      color: var(--text-muted-light);
     }
 
-    /* Hero Right Executive Card */
-    .hero-card {
-      background: rgba(7, 38, 23, 0.82);
-      border: 1px solid rgba(197, 139, 42, 0.35);
-      border-radius: var(--radius-lg);
-      padding: 32px;
-      box-shadow: var(--shadow-lg);
-      position: relative;
+    .hero-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
     }
-
-    .hero-card-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 18px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--border-dark);
-    }
-
-    .badge-live {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold-light);
-      background: var(--gold-soft);
-      padding: 5px 10px;
-      border-radius: 999px;
-    }
-
-    .hero-card h3 {
-      font-size: 1.18rem;
-      color: #FFFFFF;
-      margin-bottom: 12px;
-    }
-
-    .checklist-mini {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .checklist-mini li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.9rem;
-      color: var(--text-light-muted);
-    }
-
-    .check-icon {
-      color: var(--gold-light);
-      font-weight: 800;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
-    /* Section Defaults */
-    section {
-      padding: 84px 0;
-    }
-
-    .section-cream {
-      background: var(--bg-cream);
-    }
-
-    .section-header {
-      max-width: 720px;
-      margin-bottom: 48px;
-    }
-
-    .section-header.center {
-      margin-left: auto;
-      margin-right: auto;
-      text-align: center;
-    }
-
-    .section-header.center .eyebrow {
-      justify-content: center;
-    }
-
-    .section-header h2 {
-      font-size: clamp(1.75rem, 3vw, 2.4rem);
-      font-weight: 800;
-      color: var(--text-dark);
-      line-height: 1.2;
+    .hero-panel h3 {
+      font-size: 1.12rem;
+      color: var(--gold-bright);
       margin-bottom: 14px;
-      letter-spacing: -0.015em;
+    }
+    .pillar-list { display: grid; gap: 12px; }
+    .pillar-box {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .pillar-box strong {
+      display: block;
+      font-size: 0.96rem;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+    .pillar-box p {
+      font-size: 0.84rem;
+      color: var(--text-muted-light);
+      margin: 0;
     }
 
-    .section-header p {
-      font-size: 1.03rem;
-      color: var(--text-muted);
+    /* Light Section: All-Industry Web & App Agency */
+    .section-light {
+      background: var(--bg-light);
+      color: var(--text-dark);
+      padding: 72px 20px;
     }
-
-    /* Problem / Cost of Inaction Grid */
-    .cards-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 26px;
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
     }
-
-    .card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 30px;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    .section-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 44px;
     }
-
-    .card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .card-num {
+    .section-head .tag {
       display: inline-block;
       font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-      background: var(--gold-soft);
-      padding: 4px 10px;
-      border-radius: 4px;
-      margin-bottom: 14px;
-    }
-
-    .card h3 {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--text-dark);
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
-
-    .card-outcome {
-      padding-top: 14px;
-      border-top: 1px solid var(--border-light);
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--bg-forest);
-    }
-
-    /* Consulting Pillars */
-    .pillar-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-top: 4px solid var(--bg-forest);
-      border-radius: var(--radius-md);
-      padding: 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .pillar-card.featured {
-      border-top-color: var(--gold);
-      box-shadow: var(--shadow-md);
-    }
-
-    .pillar-tag {
-      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-      margin-bottom: 8px;
-      display: block;
+      letter-spacing: 1px;
+      color: #8A6A16;
+      background: rgba(212, 175, 55, 0.18);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+    .section-head p {
+      color: var(--text-muted-dark);
+      font-size: 1rem;
     }
 
-    .pillar-list {
-      list-style: none;
-      margin: 18px 0 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .pillar-list li {
-      font-size: 0.91rem;
-      color: var(--text-dark);
-      padding-left: 18px;
-      position: relative;
-    }
-
-    .pillar-list li::before {
-      content: "→";
-      position: absolute;
-      left: 0;
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    /* Global-to-Local Framework */
-    .framework-grid {
+    .grid-3 {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 22px;
     }
-
-    .nation-card {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-dark);
-      border-radius: var(--radius-md);
+    .light-card {
+      background: var(--bg-light-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
       padding: 26px;
-      color: var(--text-light);
+      box-shadow: 0 8px 24px rgba(19, 34, 28, 0.05);
     }
-
-    .nation-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 10px;
-      gap: 10px;
-    }
-
-    .nation-title {
+    .light-card .icon-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #13221C;
+      color: var(--gold-bright);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
       font-size: 1.1rem;
-      font-weight: 700;
-      color: #FFFFFF;
+      margin-bottom: 16px;
     }
-
-    .nation-pill {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--gold-light);
-      background: rgba(197, 139, 42, 0.16);
+    .light-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      color: var(--text-dark);
+    }
+    .light-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted-dark);
+      margin-bottom: 14px;
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chip {
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: #EFECE4;
+      color: #243830;
       padding: 4px 10px;
       border-radius: 999px;
-      white-space: nowrap;
     }
 
-    .nation-card p {
-      font-size: 0.92rem;
-      color: var(--text-light-muted);
-      margin-bottom: 12px;
-    }
-
-    .nation-adapt {
-      font-size: 0.88rem;
-      color: #FFFFFF;
-      background: rgba(7, 38, 23, 0.65);
-      padding: 10px 14px;
-      border-left: 3px solid var(--gold);
-      border-radius: 4px;
-    }
-
-    /* Interactive 60-Second Readiness Audit */
-    .audit-box {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 38px;
-      box-shadow: var(--shadow-md);
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 36px;
+    /* Industries Banner */
+    .industry-strip {
+      margin-top: 38px;
+      background: #13221C;
+      color: #F5F7F6;
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
       align-items: center;
+      justify-content: space-between;
+      gap: 20px;
     }
-
-    .audit-questions {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .audit-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      padding: 14px 16px;
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      transition: all 0.15s ease;
-      background: var(--bg-cream);
-    }
-
-    .audit-item:hover {
-      border-color: var(--bg-forest);
-    }
-
-    .audit-item input[type="checkbox"] {
-      width: 19px;
-      height: 19px;
-      accent-color: var(--bg-forest);
-      margin-top: 2px;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .audit-item label {
-      font-size: 0.93rem;
-      font-weight: 500;
-      color: var(--text-dark);
-      cursor: pointer;
-    }
-
-    .score-panel {
-      background: var(--bg-forest);
-      color: #FFFFFF;
-      border-radius: var(--radius-md);
-      padding: 30px;
-      text-align: center;
-    }
-
-    .score-circle {
-      width: 112px;
-      height: 112px;
-      border-radius: 50%;
-      border: 4px solid var(--gold);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 16px;
-      background: rgba(7, 38, 23, 0.6);
-    }
-
-    .score-num {
-      font-size: 1.85rem;
-      font-weight: 800;
-      color: var(--gold-light);
-      line-height: 1;
-    }
-
-    .score-label {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-light-muted);
-      margin-top: 4px;
-    }
-
-    .score-status {
+    .industry-strip h4 {
       font-size: 1.12rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: #FFFFFF;
-    }
-
-    .score-advice {
-      font-size: 0.88rem;
-      color: var(--text-light-muted);
-      margin-bottom: 20px;
-    }
-
-    /* Consultation Form & Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 44px;
-      align-items: start;
-    }
-
-    .contact-info h3 {
-      font-size: 1.45rem;
-      margin-bottom: 12px;
-      color: var(--text-dark);
-    }
-
-    .contact-info p {
-      color: var(--text-muted);
-      margin-bottom: 24px;
-      font-size: 0.96rem;
-    }
-
-    .direct-channels {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-
-    .channel-box {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 16px;
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      background: var(--bg-cream);
-    }
-
-    .channel-badge {
-      width: 42px;
-      height: 42px;
-      border-radius: 8px;
-      background: var(--bg-forest);
-      color: var(--gold-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.95rem;
-      flex-shrink: 0;
-    }
-
-    .channel-meta span {
-      display: block;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-muted);
-      font-weight: 700;
-    }
-
-    .channel-meta strong {
-      font-size: 0.98rem;
-      color: var(--text-dark);
-    }
-
-    .form-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 34px;
-      box-shadow: var(--shadow-md);
-    }
-
-    .form-group {
-      margin-bottom: 18px;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-
-    label.field-label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--text-dark);
+      color: var(--gold-bright);
       margin-bottom: 6px;
     }
+    .industry-strip p {
+      font-size: 0.9rem;
+      color: var(--text-muted-light);
+      max-width: 680px;
+    }
 
-    input[type="text"],
-    input[type="email"],
-    select,
-    textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-size: 0.94rem;
+    /* Dark Section: Portfolio & AgroTech Intelligence */
+    .section-dark {
+      background: var(--bg-deep);
+      padding: 72px 20px;
+    }
+    .dark-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+    .dark-card h3 {
+      font-size: 1.18rem;
+      color: var(--gold-bright);
+      margin-bottom: 8px;
+    }
+    .dark-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted-light);
+      margin-bottom: 16px;
+    }
+    .live-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: rgba(16, 185, 129, 0.16);
+      color: #34D399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    /* Interactive Project Quote Builder */
+    .quote-section {
+      background: var(--bg-light);
       color: var(--text-dark);
+      padding: 72px 20px;
+    }
+    .quote-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .form-box, .summary-box {
       background: #FFFFFF;
-      transition: border-color 0.2s ease;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 10px 28px rgba(19, 34, 28, 0.06);
     }
-
-    input:focus,
-    select:focus,
-    textarea:focus {
-      outline: none;
-      border-color: var(--bg-forest);
+    .field-group { margin-bottom: 18px; }
+    .field-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
     }
-
-    textarea {
-      min-height: 105px;
-      resize: vertical;
+    .field-group input, .field-group select, .field-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #CFCBC0;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: #FAF9F6;
     }
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #F7F5F0;
+      border: 1px solid #E2DED5;
+      padding: 10px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .check-item input { width: 17px; height: 17px; accent-color: #13221C; }
 
-    .form-note {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: 10px;
+    .summary-box {
+      background: #13221C;
+      color: #F5F7F6;
+      border-color: var(--border-dark);
+    }
+    .summary-box h3 {
+      color: var(--gold-bright);
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+    .summary-list {
+      list-style: none;
+      margin: 14px 0 20px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-muted-light);
+    }
+    .summary-list li::before {
+      content: "✓ ";
+      color: var(--gold-bright);
+      font-weight: 800;
+    }
+    .cta-stack { display: grid; gap: 10px; }
+    .btn-whatsapp {
+      background: #25D366;
+      color: #081C10;
+      font-weight: 800;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+    .btn-email {
+      background: rgba(255, 255, 255, 0.1);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-weight: 700;
+      padding: 12px 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 0.92rem;
       text-align: center;
     }
 
-    /* Footer */
     footer {
-      background: var(--bg-dark);
-      color: var(--text-light-muted);
-      padding: 52px 0 32px;
+      background: #07110D;
       border-top: 1px solid var(--border-dark);
-    }
-
-    .footer-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 32px;
-      padding-bottom: 32px;
-      border-bottom: 1px solid var(--border-dark);
-    }
-
-    .footer-tagline {
-      max-width: 420px;
-      font-size: 0.9rem;
-      margin-top: 12px;
-      color: var(--text-light-muted);
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 24px;
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-muted-light);
       font-size: 0.88rem;
     }
+    footer strong { color: var(--gold-bright); }
 
-    .footer-links a:hover {
-      color: var(--gold-light);
-    }
-
-    .footer-bottom {
-      padding-top: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 0.82rem;
-    }
-
-    /* Responsive */
-    @media (max-width: 960px) {
-      .hero-grid,
-      .audit-box,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .cards-3 {
-        grid-template-columns: 1fr;
-      }
-
-      .framework-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .nav-links,
-      .nav-actions .btn-outline-light {
-        display: none;
-      }
-
-      .nav-links.open {
-        display: flex;
-        flex-direction: column;
-        position: absolute;
-        top: 76px;
-        left: 0;
-        right: 0;
-        background: var(--bg-dark);
-        padding: 20px 24px;
-        border-bottom: 1px solid var(--border-dark);
-        gap: 16px;
-      }
-
-      .mobile-toggle {
-        display: inline-block;
-      }
-
-      .hero-trust-bar,
-      .form-row {
-        grid-template-columns: 1fr;
-      }
+    @media (max-width: 860px) {
+      .hero, .quote-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
   <header>
-    <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Vertex Grow & Yield Global Home">
-        <!-- Custom Diamond V + Y Institutional SVG Emblem -->
-        <svg width="42" height="42" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <polygon points="50,6 92,38 50,94 8,38" fill="#0B3B24" stroke="#FFFFFF" stroke-width="5"/>
-          <polyline points="22,36 50,78 78,36" stroke="#FFFFFF" stroke-width="5" fill="none"/>
-          <path d="M33 34 L50 58 L67 34 M50 58 L50 82" stroke="#C58B2A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="42" y="25" width="4" height="12" fill="#C58B2A"/>
-          <rect x="48" y="19" width="4" height="18" fill="#FFFFFF"/>
-          <rect x="54" y="23" width="4" height="14" fill="#C58B2A"/>
-        </svg>
-        <div class="brand-text">
-          <span class="brand-title">VERTEX GROW &amp; YIELD GLOBAL</span>
-          <span class="brand-sub">AgroTech &amp; Digital Consulting</span>
-        </div>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <div class="brand-mark">V+Y</div>
+        <span>Vertex Grow &amp; Yield Global<small>Web Agency &bull; Apps &bull; Data Intelligence</small></span>
       </a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#challenges">Why Farms Leak Value</a></li>
-        <li><a href="#services">Consulting Pillars</a></li>
-        <li><a href="#framework">Global-to-Local Playbook</a></li>
-        <li><a href="#readiness-audit">60-Sec Readiness Check</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="#consultation" class="btn btn-gold">Book Consultation</a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">&#9776;</button>
-      </div>
+      <nav class="nav-links">
+        <a href="#web-agency">Web &amp; App Studio</a>
+        <a href="#portfolio">Live Work</a>
+        <a href="#agrotech">AgroTech &amp; Data</a>
+        <a href="#quote">Start a Project</a>
+      </nav>
+      <a href="#quote" class="btn-gold">Build Your Website</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="top" class="hero grid-bg">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow">Vision &bull; Precision &bull; Scale</div>
-        <h1>Building <span>Data-Driven, Globally Competitive</span> Agribusinesses.</h1>
-        <p class="lead">
-          We partner with commercial farms, agro-processors, and agricultural ventures across Nigeria and Africa to replace operational guesswork with verifiable yield analytics, buyer-ready web infrastructure, and institutional positioning.
-        </p>
-        <div class="hero-ctas">
-          <a href="#consultation" class="btn btn-gold">Request an Agribusiness Audit &rarr;</a>
-          <a href="#readiness-audit" class="btn btn-outline-light">Take 60-Second Readiness Check</a>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">All-Industry Digital Presence &amp; Data Consulting</div>
+      <h1>We Build High-Converting <em>Websites &amp; Mobile Apps</em> for Every Brand &amp; Business.</h1>
+      <p>Whether you run a retail store, bakery, restaurant, real estate firm, clinic, consulting agency, or agribusiness, <strong>Vertex Grow &amp; Yield Global</strong> designs, builds, and launches your live online presence—complete with WhatsApp ordering, installable mobile web apps, and Google Search visibility.</p>
+      <div class="hero-actions">
+        <a href="#quote" class="btn-gold">Request a Website or App</a>
+        <a href="#portfolio" class="btn-outline">View Live Client Work</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-item">
+          <strong>All Sectors</strong>
+          <span>Retail, Food, Corporate &amp; Agro</span>
         </div>
-
-        <div class="hero-trust-bar">
-          <div class="trust-item">
-            <strong>Yield &amp; Cost Intelligence</strong>
-            <span>Audit-ready farm &amp; inventory dashboards</span>
-          </div>
-          <div class="trust-item">
-            <strong>Buyer-Ready Infrastructure</strong>
-            <span>Digital systems built for off-takers &amp; export</span>
-          </div>
-          <div class="trust-item">
-            <strong>Institutional Positioning</strong>
-            <span>Executive pitch decks &amp; visual field proof</span>
-          </div>
+        <div class="trust-item">
+          <strong>3&ndash;5 Days</strong>
+          <span>Fast Launch &amp; Google Indexing</span>
+        </div>
+        <div class="trust-item">
+          <strong>Web + PWA</strong>
+          <span>Mobile-Ready &amp; Installable</span>
         </div>
       </div>
+    </div>
 
-      <!-- Executive Briefing Card -->
-      <aside class="hero-card" aria-label="Executive Advisory Overview">
-        <div class="hero-card-header">
-          <span class="badge-live">&#9679; Executive Advisory</span>
-          <span style="font-size: 0.8rem; color: var(--text-light-muted);">Nigeria &amp; Pan-Africa</span>
+    <div class="hero-panel">
+      <h3>Two Core Divisions Under One Roof</h3>
+      <div class="pillar-list">
+        <div class="pillar-box">
+          <strong>1. Digital Presence &amp; Web Engineering Studio</strong>
+          <p>Custom websites, WhatsApp checkout stores, Progressive Web Apps (PWAs), and Google Search Console setup for any brand or company.</p>
         </div>
-        <h3>From Field Execution to Boardroom Readiness</h3>
-        <ul class="checklist-mini">
-          <li>
-            <span class="check-icon">&#10003;</span>
-            <span>Eliminate silent post-harvest, feed, and input leaks with structured operational tracking.</span>
-          </li>
-          <li>
-            <span class="check-icon">&#10003;</span>
-            <span>Build digital credibility that institutional off-takers, partners, and investors verify in seconds.</span>
-          </li>
-          <li>
-            <span class="check-icon">&#10003;</span>
-            <span>Adapt proven precision-agriculture workflows from top AgroTech nations to local market realities.</span>
-          </li>
-        </ul>
-        <a href="mailto:vickyvertex9@gmail.com?subject=Executive%20Advisory%20Inquiry%20-%20Vertex%20Grow%20%26%20Yield%20Global" class="btn btn-gold" style="width: 100%;">
-          Email Direct: vickyvertex9@gmail.com
-        </a>
-      </aside>
+        <div class="pillar-box">
+          <strong>2. AgroTech, Data Analytics &amp; Business Strategy</strong>
+          <p>Farm yield modeling, supply-chain analytics, investor readiness audits, and operational dashboards for modern agribusinesses.</p>
+        </div>
+        <div class="pillar-box">
+          <strong>Direct Contact &amp; Project Desk</strong>
+          <p>Email: <strong>vickyvertex9@gmail.com</strong> &bull; WhatsApp: <strong>07042668443</strong></p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Cost of Inaction / Problem Section -->
-  <section id="challenges" class="section-cream">
+  <section id="web-agency" class="section-light">
     <div class="container">
-      <div class="section-header">
-        <div class="eyebrow">The Operational Gap</div>
-        <h2>High-Potential Agribusinesses Rarely Fail From Hard Work. They Lose Value to Three Invisible Leaks.</h2>
-        <p>Before institutional buyers sign off-take contracts or investors deploy capital, they look for structure, verifiable numbers, and digital proof.</p>
+      <div class="section-head">
+        <span class="tag">For Any Business, Brand or Startup</span>
+        <h2>Complete Web Design &amp; Online Presence Solutions</h2>
+        <p>Don't leave your business invisible online. We turn your products and services into a fast, mobile-friendly digital storefront that brings customers straight to your phone.</p>
       </div>
 
-      <div class="cards-3">
-        <article class="card">
-          <span class="card-num">LEAK 01 &bull; DATA BLINDNESS</span>
-          <h3>Unverified Yield &amp; Input Margins</h3>
-          <p>Running commercial production on scattered notebooks hides true unit costs, feed conversion losses, and post-harvest shrinkage until profit margins disappear.</p>
-          <div class="card-outcome">Fix: Real-time production &amp; margin dashboards</div>
-        </article>
-
-        <article class="card">
-          <span class="card-num">LEAK 02 &bull; DIGITAL INVISIBILITY</span>
-          <h3>Zero Credibility With Institutional Buyers</h3>
-          <p>When large processors, exporters, or international partners search your agribusiness online and find no authoritative web presence, deals stall before the first call.</p>
-          <div class="card-outcome">Fix: High-converting, buyer-ready web systems</div>
-        </article>
-
-        <article class="card">
-          <span class="card-num">LEAK 03 &bull; DUE DILIGENCE FRICTION</span>
-          <h3>Unstructured Pitch &amp; Field Proof</h3>
-          <p>Strong operational capacity goes undervalued when farms lack clear visual documentation, structured capability statements, and investor-grade reporting.</p>
-          <div class="card-outcome">Fix: Institutional brand &amp; investor documentation</div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Core Consulting Pillars -->
-  <section id="services">
-    <div class="container">
-      <div class="section-header center">
-        <div class="eyebrow">Consulting Pillars</div>
-        <h2>Integrated Technical, Analytical &amp; Digital Execution</h2>
-        <p>We combine agricultural domain focus with data science, web engineering, and executive visual storytelling under one roof.</p>
-      </div>
-
-      <div class="cards-3">
-        <!-- Pillar 1 -->
-        <article class="pillar-card">
-          <div>
-            <span class="pillar-tag">Pillar 01 &bull; Data Intelligence</span>
-            <h3>Operational &amp; Yield Analytics</h3>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin-top: 8px;">Turn raw farm, processing, and inventory logs into clean executive dashboards that protect margins.</p>
-            <ul class="pillar-list">
-              <li>Crop cycle, livestock &amp; feed cost-per-unit tracking</li>
-              <li>Post-harvest loss &amp; warehouse inventory analytics</li>
-              <li>Commodity price &amp; margin forecasting models</li>
-              <li>Bank-ready &amp; investor-ready performance scorecards</li>
-            </ul>
-          </div>
-          <a href="#consultation" class="btn btn-forest" style="width: 100%;">Inquire About Data Systems</a>
-        </article>
-
-        <!-- Pillar 2 -->
-        <article class="pillar-card featured">
-          <div>
-            <span class="pillar-tag">Pillar 02 &bull; Digital Infrastructure</span>
-            <h3>Buyer-Ready Web &amp; Digital Systems</h3>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin-top: 8px;">Build fast, authoritative websites designed to convert off-takers, partners, and B2B buyers.</p>
-            <ul class="pillar-list">
-              <li>Institutional agribusiness &amp; export corporate websites</li>
-              <li>B2B supply-capacity &amp; product specification portals</li>
-              <li>Automated lead capture &amp; buyer inquiry workflows</li>
-              <li>Mobile-first speed &amp; search visibility optimization</li>
-            </ul>
-          </div>
-          <a href="#consultation" class="btn btn-gold" style="width: 100%;">Build Your Digital Infrastructure</a>
-        </article>
-
-        <!-- Pillar 3 -->
-        <article class="pillar-card">
-          <div>
-            <span class="pillar-tag">Pillar 03 &bull; Market Positioning</span>
-            <h3>Executive Media &amp; Investor Readiness</h3>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin-top: 8px;">Translate real field capacity into compelling visual proof that commands industry trust.</p>
-            <ul class="pillar-list">
-              <li>Investor pitch decks &amp; corporate capability profiles</li>
-              <li>Field operations video editing &amp; visual case studies</li>
-              <li>Executive LinkedIn thought-leadership &amp; data reports</li>
-              <li>Brand identity systems for scaling agro-enterprises</li>
-            </ul>
-          </div>
-          <a href="#consultation" class="btn btn-forest" style="width: 100%;">Position Your Agribusiness</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Global-to-Local Playbook -->
-  <section id="framework" class="grid-bg" style="color: var(--text-light);">
-    <div class="container">
-      <div class="section-header">
-        <div class="eyebrow">Global-to-Local Methodology</div>
-        <h2 style="color: #FFFFFF;">Adapting Proven Global AgroTech Standards for Nigerian &amp; African Realities</h2>
-        <p style="color: var(--text-light-muted);">We study how top agricultural economies achieve scale—and engineer practical versions tailored to local infrastructure, cooperatives, and off-take markets.</p>
-      </div>
-
-      <div class="framework-grid">
-        <div class="nation-card">
-          <div class="nation-header">
-            <span class="nation-title">The Netherlands Model</span>
-            <span class="nation-pill">Precision Data &amp; Cooperatives</span>
-          </div>
-          <p>World-leading export efficiency powered by standardized farm-gate data logging and tight cooperative aggregation.</p>
-          <div class="nation-adapt"><strong>Our Adaptation:</strong> Standardized digital production logs and cluster reporting so local farms meet institutional buyer specifications.</div>
-        </div>
-
-        <div class="nation-card">
-          <div class="nation-header">
-            <span class="nation-title">The Israel Model</span>
-            <span class="nation-pill">Resource &amp; Yield Efficiency</span>
-          </div>
-          <p>Maximizing output per hectare and per liter of water through tight integration of agronomy advisory and digital tools.</p>
-          <div class="nation-adapt"><strong>Our Adaptation:</strong> Embedding actionable input schedules and cost-efficiency benchmarks directly into client operations.</div>
-        </div>
-
-        <div class="nation-card">
-          <div class="nation-header">
-            <span class="nation-title">The India &amp; Kenya Model</span>
-            <span class="nation-pill">Smallholder Identity &amp; Off-Take Rails</span>
-          </div>
-          <p>Scaling fragmented producers through digital farmer profiles, transparent commodity pricing, and input-to-offtake linkage.</p>
-          <div class="nation-adapt"><strong>Our Adaptation:</strong> Mobile-friendly, low-bandwidth digital records that turn harvest history into verifiable credit and off-take trust.</div>
-        </div>
-
-        <div class="nation-card">
-          <div class="nation-header">
-            <span class="nation-title">The Institutional Capital Model</span>
-            <span class="nation-pill">Risk Transparency &amp; Governance</span>
-          </div>
-          <p>Attracting long-term capital by pairing mapped production assets with auditable progress tracking and insurance verification.</p>
-          <div class="nation-adapt"><strong>Our Adaptation:</strong> Structuring executive reporting and visual field verification so ventures pass investor due diligence.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive 60-Second Agribusiness Readiness Audit -->
-  <section id="readiness-audit" class="section-cream">
-    <div class="container">
-      <div class="section-header center">
-        <div class="eyebrow">Self-Diagnostic Tool</div>
-        <h2>60-Second Agribusiness Digital &amp; Data Readiness Check</h2>
-        <p>Check the systems your agribusiness currently has active to see how ready you are for institutional buyers and scale.</p>
-      </div>
-
-      <div class="audit-box">
-        <div class="audit-questions">
-          <div class="audit-item">
-            <input type="checkbox" id="q1" class="audit-check" />
-            <label for="q1">We track unit production cost, input usage, and net margin digitally for every cycle (not just paper notebooks).</label>
-          </div>
-          <div class="audit-item">
-            <input type="checkbox" id="q2" class="audit-check" />
-            <label for="q2">We have a fast, authoritative website that clearly presents our production capacity, specs, and B2B contact channels.</label>
-          </div>
-          <div class="audit-item">
-            <input type="checkbox" id="q3" class="audit-check" />
-            <label for="q3">We measure post-harvest losses, feed conversion, or warehouse inventory shrinkage with weekly data logs.</label>
-          </div>
-          <div class="audit-item">
-            <input type="checkbox" id="q4" class="audit-check" />
-            <label for="q4">We have executive visual proof (field documentation, capability profile, or pitch deck) ready to send investors or off-takers within 5 minutes.</label>
-          </div>
-          <div class="audit-item">
-            <input type="checkbox" id="q5" class="audit-check" />
-            <label for="q5">Our digital presence actively generates inbound inquiries from bulk buyers, processors, or strategic partners.</label>
+      <div class="grid-3">
+        <div class="light-card">
+          <div class="icon-badge">01</div>
+          <h3>Custom Business &amp; Brand Websites</h3>
+          <p>Clean, modern, mobile-responsive websites tailored to your brand identity—built to convert visitors into paying clients.</p>
+          <div class="chip-row">
+            <span class="chip">Corporate Sites</span>
+            <span class="chip">Landing Pages</span>
+            <span class="chip">Portfolio Sites</span>
           </div>
         </div>
 
-        <div class="score-panel" aria-live="polite">
-          <div class="score-circle">
-            <span class="score-num" id="scorePercent">0%</span>
-            <span class="score-label">Readiness</span>
+        <div class="light-card">
+          <div class="icon-badge">02</div>
+          <h3>WhatsApp Ordering &amp; E-Commerce</h3>
+          <p>Interactive product catalogs with live price calculators, custom order bundles, and one-tap itemized WhatsApp checkout.</p>
+          <div class="chip-row">
+            <span class="chip">Bakeries &amp; Food</span>
+            <span class="chip">Fashion &amp; Retail</span>
+            <span class="chip">Event Catering</span>
           </div>
-          <div class="score-status" id="scoreStatus">High Revenue &amp; Visibility Leak</div>
-          <p class="score-advice" id="scoreAdvice">
-            You are leaving institutional buyers and profit margins on the table. Start with a foundational data &amp; web audit.
-          </p>
-          <a href="#consultation" class="btn btn-gold" style="width: 100%;">Request Custom Diagnostic</a>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Consultation & Direct Contact -->
-  <section id="consultation">
-    <div class="container contact-grid">
-      <div class="contact-info">
-        <div class="eyebrow">Start a Conversation</div>
-        <h3>Ready to Modernize Your Agribusiness Operations &amp; Market Presence?</h3>
-        <p>
-          Whether you operate a commercial farm, manage an agro-processing facility, or are structuring an agricultural venture for institutional partners, let's discuss practical, high-ROI steps tailored to your operation.
-        </p>
-
-        <div class="direct-channels">
-          <div class="channel-box">
-            <div class="channel-badge">@</div>
-            <div class="channel-meta">
-              <span>Direct Executive Email</span>
-              <strong><a href="mailto:vickyvertex9@gmail.com">vickyvertex9@gmail.com</a></strong>
-            </div>
-          </div>
-
-          <div class="channel-box">
-            <div class="channel-badge">VY</div>
-            <div class="channel-meta">
-              <span>Advisory Focus</span>
-              <strong>AgroTech Data &bull; Web Systems &bull; Brand Strategy</strong>
-            </div>
-          </div>
-
-          <div class="channel-box">
-            <div class="channel-badge">NG</div>
-            <div class="channel-meta">
-              <span>Regional Coverage</span>
-              <strong>Nigeria &amp; Pan-African Agribusiness Markets</strong>
-            </div>
+        <div class="light-card">
+          <div class="icon-badge">03</div>
+          <h3>Installable Apps (PWA) &amp; Google SEO</h3>
+          <p>Turn your website into an installable phone app ("Add to Home Screen") and get verified on Google Search Console so customers find you on Google.</p>
+          <div class="chip-row">
+            <span class="chip">Mobile Web Apps</span>
+            <span class="chip">Google Indexing</span>
+            <span class="chip">Fast Hosting</span>
           </div>
         </div>
       </div>
 
-      <div class="form-card">
-        <form id="inquiryForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label class="field-label" for="fullName">Full Name *</label>
-              <input type="text" id="fullName" name="fullName" placeholder="e.g., Adewale Okafor" required />
-            </div>
-            <div class="form-group">
-              <label class="field-label" for="email">Work Email *</label>
-              <input type="email" id="email" name="email" placeholder="name@company.com" required />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="field-label" for="orgName">Farm / Organization Name</label>
-              <input type="text" id="orgName" name="orgName" placeholder="e.g., GreenHarvest Farms Ltd" />
-            </div>
-            <div class="form-group">
-              <label class="field-label" for="focusArea">Primary Priority *</label>
-              <select id="focusArea" name="focusArea" required>
-                <option value="Operational & Yield Data Analytics">Operational &amp; Yield Data Analytics</option>
-                <option value="Buyer-Ready Website & Digital Infrastructure">Buyer-Ready Website &amp; Digital Infrastructure</option>
-                <option value="Investor Pitch Deck & Visual Documentation">Investor Pitch Deck &amp; Visual Documentation</option>
-                <option value="Full AgroTech & Digital Transformation Audit">Full AgroTech &amp; Digital Transformation Audit</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label" for="message">Brief Overview of Your Operation &amp; Goals *</label>
-            <textarea id="message" name="message" placeholder="Tell us about your current agricultural value chain, scale, and what you want to improve..." required></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-gold" style="width: 100%; font-size: 0.98rem;">
-            Send Advisory Inquiry via Email &rarr;
-          </button>
-          <p class="form-note">
-            Opens your email client pre-addressed to <strong>vickyvertex9@gmail.com</strong> with your structured brief.
-          </p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-top">
+      <div class="industry-strip">
         <div>
-          <div class="brand">
-            <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <polygon points="50,6 92,38 50,94 8,38" fill="#0B3B24" stroke="#FFFFFF" stroke-width="5"/>
-              <polyline points="22,36 50,78 78,36" stroke="#FFFFFF" stroke-width="5" fill="none"/>
-              <path d="M33 34 L50 58 L67 34 M50 58 L50 82" stroke="#C58B2A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <div class="brand-text">
-              <span class="brand-title">VERTEX GROW &amp; YIELD GLOBAL</span>
-              <span class="brand-sub">Vision &bull; Precision &bull; Scale</span>
-            </div>
-          </div>
-          <p class="footer-tagline">
-            Building data-driven, globally competitive agribusinesses through operational analytics, digital infrastructure, and institutional positioning.
-          </p>
+          <h4>Built for Virtually Any Industry</h4>
+          <p>Bakeries &amp; Restaurants &bull; Fashion &amp; Beauty Brands &bull; Real Estate &amp; Construction &bull; Clinics &amp; Pharmacies &bull; Schools &amp; Training Academies &bull; Logistics &amp; Agribusinesses.</p>
         </div>
-
-        <div class="footer-links">
-          <a href="#challenges">Operational Leaks</a>
-          <a href="#services">Consulting Pillars</a>
-          <a href="#framework">Global Playbook</a>
-          <a href="#readiness-audit">Readiness Check</a>
-          <a href="mailto:vickyvertex9@gmail.com">vickyvertex9@gmail.com</a>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; <span id="year"></span> Vertex Grow &amp; Yield Global. All rights reserved.</span>
-        <span>AgroTech Intelligence &bull; Digital Infrastructure &bull; Institutional Positioning</span>
+        <a href="#quote" class="btn-gold">Get Your Business Online</a>
       </div>
     </div>
+  </section>
+
+  <section id="portfolio" class="section-dark">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag" style="color:#F0C94D;">Live Deployed Projects</span>
+        <h2 style="color:#FFFFFF;">Recent Websites &amp; Digital Systems Built by Vertex</h2>
+        <p style="color:#B8C7C0;">Explore real, live production websites we designed, coded, and indexed on Google.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="dark-card">
+          <span class="live-badge">LIVE PRODUCTION SITE</span>
+          <h3>NUS Bread by Natty Baker</h3>
+          <p>Full-featured bakery website and ordering system with animated showcase, party catering packages, live Naira calculator, and instant WhatsApp checkout.</p>
+          <a href="https://feedbackhgslimited-coder.github.io/nus-bread-natty-baker/" target="_blank" rel="noopener" class="btn-outline">Open Live Bakery Site &rarr;</a>
+        </div>
+
+        <div class="dark-card" id="agrotech">
+          <span class="live-badge">AGROTECH &amp; BI DIVISION</span>
+          <h3>Agricultural Yield &amp; Data Intelligence</h3>
+          <p>Data science, crop &amp; livestock cost-benefit modeling, market-linkage analytics, and investor-ready operational frameworks for farms and food processors.</p>
+          <a href="#quote" class="btn-outline">Book AgroTech Consultation &rarr;</a>
+        </div>
+
+        <div class="dark-card">
+          <span class="live-badge">YOUR BRAND NEXT</span>
+          <h3>Custom Website or App for Your Company</h3>
+          <p>Need a sleek website, booking portal, or WhatsApp storefront for your business? Tell us what you sell and we will launch it in days.</p>
+          <a href="#quote" class="btn-gold">Start Your Project &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" class="quote-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Project Brief &amp; Instant Inquiry</span>
+        <h2>Launch Your Website, App, or Data Project</h2>
+        <p>Select what your business needs below and send your project brief directly to our team via WhatsApp or Email.</p>
+      </div>
+
+      <div class="quote-grid">
+        <div class="form-box">
+          <div class="field-group">
+            <label for="bizName">Your Name or Company / Brand Name</label>
+            <input type="text" id="bizName" placeholder="e.g., Adeyemi Logistics / Glow Studio / GreenFields Ltd" oninput="updateBrief()" />
+          </div>
+
+          <div class="field-group">
+            <label for="bizType">Industry / Business Category</label>
+            <select id="bizType" onchange="updateBrief()">
+              <option value="Retail, Fashion, Beauty or E-Commerce">Retail, Fashion, Beauty or E-Commerce</option>
+              <option value="Food, Bakery, Restaurant or Event Catering">Food, Bakery, Restaurant or Event Catering</option>
+              <option value="Corporate, Consulting, Real Estate or Services">Corporate, Consulting, Real Estate or Services</option>
+              <option value="Healthcare, Education, Tech or Logistics">Healthcare, Education, Tech or Logistics</option>
+              <option value="Agribusiness, Farming or Food Processing">Agribusiness, Farming or Food Processing</option>
+              <option value="Other Brand / Personal Portfolio">Other Brand / Personal Portfolio</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label>Select Services Needed</label>
+            <div class="check-grid">
+              <label class="check-item"><input type="checkbox" class="srv-check" value="Custom Business Website" checked onchange="updateBrief()" /> Business Website</label>
+              <label class="check-item"><input type="checkbox" class="srv-check" value="WhatsApp Ordering & Price Calculator" onchange="updateBrief()" /> WhatsApp Ordering Store</label>
+              <label class="check-item"><input type="checkbox" class="srv-check" value="Installable Mobile Web App (PWA)" onchange="updateBrief()" /> Installable Mobile App</label>
+              <label class="check-item"><input type="checkbox" class="srv-check" value="Google Search Console & SEO Indexing" onchange="updateBrief()" /> Google Search Indexing</label>
+              <label class="check-item"><input type="checkbox" class="srv-check" value="Data Analytics & Business Strategy" onchange="updateBrief()" /> Data &amp; AgroTech Advisory</label>
+            </div>
+          </div>
+
+          <div class="field-group" style="margin-bottom:0;">
+            <label for="bizNotes">Brief Description of Your Goal</label>
+            <textarea id="bizNotes" rows="3" placeholder="Tell us what products or services you offer and how soon you want to launch..." oninput="updateBrief()"></textarea>
+          </div>
+        </div>
+
+        <div class="summary-box">
+          <h3>Your Project Brief Summary</h3>
+          <p style="font-size:0.88rem; color:#B8C7C0;">Review your selected package and send it directly to Vertex Grow &amp; Yield Global for a fast response:</p>
+          <ul class="summary-list" id="briefPreview">
+            <li>Client: Prospective Brand</li>
+            <li>Industry: Retail, Fashion, Beauty or E-Commerce</li>
+            <li>Services: Custom Business Website</li>
+          </ul>
+          <div class="cta-stack">
+            <button type="button" class="btn-whatsapp" onclick="sendWhatsAppBrief()">Send Project Brief on WhatsApp (07042668443)</button>
+            <button type="button" class="btn-email" onclick="sendEmailBrief()">Send Brief via Email (vickyvertex9@gmail.com)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Vertex Grow &amp; Yield Global</strong> &mdash; Web Design, Mobile Web Apps, Digital Presence &amp; Business Intelligence</p>
+    <p style="margin-top:6px;">Email: vickyvertex9@gmail.com &bull; WhatsApp: 07042668443 &bull; Serving Brands &amp; Enterprises Worldwide</p>
   </footer>
 
   <script>
-    // Dynamic Copyright Year
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    // Mobile Navigation Toggle
-    const mobileToggle = document.getElementById("mobileToggle");
-    const navLinks = document.getElementById("navLinks");
-    mobileToggle.addEventListener("click", () => {
-      navLinks.classList.toggle("open");
-    });
-
-    // Close mobile menu when clicking a link
-    navLinks.querySelectorAll("a").forEach(link => {
-      link.addEventListener("click", () => navLinks.classList.remove("open"));
-    });
-
-    // Interactive 60-Second Agribusiness Readiness Calculator
-    const checkboxes = document.querySelectorAll(".audit-check");
-    const scorePercent = document.getElementById("scorePercent");
-    const scoreStatus = document.getElementById("scoreStatus");
-    const scoreAdvice = document.getElementById("scoreAdvice");
-
-    function updateReadinessScore() {
-      const checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
-      const pct = checkedCount * 20;
-      scorePercent.textContent = pct + "%";
-
-      if (pct <= 20) {
-        scoreStatus.textContent = "High Revenue & Visibility Leak";
-        scoreAdvice.textContent = "You are leaving institutional buyers and profit margins on the table. Start with a foundational data & web audit.";
-      } else if (pct <= 60) {
-        scoreStatus.textContent = "Developing — Partial Digital Structure";
-        scoreAdvice.textContent = "You have core operations running, but gaps in data tracking or web positioning are slowing down institutional deals.";
-      } else if (pct === 80) {
-        scoreStatus.textContent = "Strong — Ready for Market Expansion";
-        scoreAdvice.textContent = "Your foundation is solid. Fine-tuning your executive positioning and buyer funnels will unlock larger off-take contracts.";
-      } else {
-        scoreStatus.textContent = "Institutional & Scale Ready";
-        scoreAdvice.textContent = "Your agribusiness operates with high digital maturity. Let's explore advanced analytics and regional scale partnerships.";
+    function getBriefData() {
+      var name = document.getElementById("bizName").value.trim() || "Prospective Brand";
+      var industry = document.getElementById("bizType").value;
+      var notes = document.getElementById("bizNotes").value.trim() || "Looking to build a strong online presence.";
+      var checks = document.querySelectorAll(".srv-check:checked");
+      var services = [];
+      for (var i = 0; i < checks.length; i++) {
+        services.push(checks[i].value);
       }
+      if (services.length === 0) {
+        services.push("Custom Business Website");
+      }
+      return { name: name, industry: industry, services: services, notes: notes };
     }
 
-    checkboxes.forEach(cb => cb.addEventListener("change", updateReadinessScore));
+    function updateBrief() {
+      var data = getBriefData();
+      var list = document.getElementById("briefPreview");
+      list.innerHTML =
+        "<li>Client: " + data.name + "</li>" +
+        "<li>Industry: " + data.industry + "</li>" +
+        "<li>Services: " + data.services.join(", ") + "</li>" +
+        "<li>Notes: " + data.notes + "</li>";
+    }
 
-    // Consultation Form -> Pre-formatted Email Brief to vickyvertex9@gmail.com
-    const inquiryForm = document.getElementById("inquiryForm");
-    inquiryForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      const name = document.getElementById("fullName").value.trim();
-      const email = document.getElementById("email").value.trim();
-      const org = document.getElementById("orgName").value.trim() || "Not specified";
-      const focus = document.getElementById("focusArea").value;
-      const msg = document.getElementById("message").value.trim();
-      const readiness = scorePercent.textContent;
+    function sendWhatsAppBrief() {
+      var data = getBriefData();
+      var text =
+        "Hello Vertex Grow & Yield Global! I want to start a digital/website project.%0A%0A" +
+        "*Name / Brand:* " + encodeURIComponent(data.name) + "%0A" +
+        "*Industry:* " + encodeURIComponent(data.industry) + "%0A" +
+        "*Services Needed:* " + encodeURIComponent(data.services.join(", ")) + "%0A" +
+        "*Details:* " + encodeURIComponent(data.notes);
+      window.open("https://wa.me/2347042668443?text=" + text, "_blank");
+    }
 
-      const subject = encodeURIComponent(`Advisory Inquiry: ${focus} — ${name}`);
-      const body = encodeURIComponent(
-        `Hello Vertex Grow & Yield Global Team,
+    function sendEmailBrief() {
+      var data = getBriefData();
+      var subject = encodeURIComponent("New Website / Digital Project Inquiry - " + data.name);
+      var body = encodeURIComponent(
+        "Hello Vertex Grow & Yield Global,
 
-` +
-        `I would like to request an executive consultation.
+" +
+        "Name / Brand: " + data.name + "
+" +
+        "Industry: " + data.industry + "
+" +
+        "Services Needed: " + data.services.join(", ") + "
+" +
+        "Project Details: " + data.notes + "
 
-` +
-        `--- CLIENT BRIEF ---
-` +
-        `Name: ${name}
-` +
-        `Email: ${email}
-` +
-        `Organization / Farm: ${org}
-` +
-        `Primary Priority: ${focus}
-` +
-        `Self-Audit Readiness Score: ${readiness}
-
-` +
-        `Operation & Goals:
-${msg}
-
-` +
-        `Best regards,
-${name}`
+" +
+        "Please share timeline and next steps."
       );
+      window.location.href = "mailto:vickyvertex9@gmail.com?subject=" + subject + "&body=" + body;
+    }
 
-      window.location.href = `mailto:vickyvertex9@gmail.com?subject=${subject}&body=${body}`;
-    });
+    updateBrief();
   </script>
 </body>
 </html>
