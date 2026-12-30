@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vertex CRM — Lead &amp; Project Tracker</title>
+  <style>
+    :root {
+      --bg: #0A0D12;
+      --panel: #111822;
+      --panel-2: #161F2C;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --emerald: #10B981;
+      --gold: #EAB308;
+      --danger: #EF4444;
+      --blue: #38BDF8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 1.5rem 4%;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--emerald), #059669);
+      color: #03150E;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+    }
+
+    h1 { font-size: 1.35rem; letter-spacing: -0.02em; }
+    .sub { font-size: 0.82rem; color: var(--muted); }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+    button, .btn {
+      padding: 0.62rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover { border-color: var(--emerald); }
+    .btn-primary {
+      background: var(--emerald);
+      color: #04150E;
+      border-color: var(--emerald);
+    }
+    .btn-primary:hover { background: #34D399; }
+    .btn-danger { color: #FCA5A5; border-color: rgba(239, 68, 68, 0.35); }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+    }
+    .stat-card small { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .stat-card strong { display: block; font-size: 1.65rem; margin-top: 0.2rem; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+    }
+
+    .card h2 {
+      font-size: 1rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .field { margin-bottom: 0.85rem; }
+    .field label { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 0.3rem; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 0.62rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .toolbar input, .toolbar select {
+      padding: 0.55rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      font-size: 0.85rem;
+    }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td {
+      padding: 0.78rem 0.75rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
+
+    .status-pill {
+      display: inline-block;
+      padding: 0.22rem 0.58rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+    .st-New { background: rgba(56, 189, 248, 0.16); color: var(--blue); }
+    .st-Contacted { background: rgba(234, 179, 8, 0.16); color: var(--gold); }
+    .st-Proposal { background: rgba(168, 85, 247, 0.16); color: #C084FC; }
+    .st-Won { background: rgba(16, 185, 129, 0.16); color: var(--emerald); }
+
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 2rem 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="badge">VG</div>
+      <div>
+        <h1>Vertex Grow &amp; Yield Global — Client CRM</h1>
+        <div class="sub">Track website, WhatsApp store, PWA &amp; agrotech leads (saved locally in your browser)</div>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="index.html" style="text-decoration:none;">← Website</a>
+      <a class="btn" href="vertex_proposal.pdf" download style="text-decoration:none;">Proposal PDF</a>
+      <button type="button" id="pasteImportBtn">Paste Brief from Website</button>
+      <button type="button" id="exportCsvBtn">Export CSV</button>
+    </div>
+  </header>
+
+  <section class="stats">
+    <div class="stat-card"><small>Total Leads</small><strong id="stTotal">0</strong></div>
+    <div class="stat-card"><small>New Inquiries</small><strong id="stNew" style="color: var(--blue);">0</strong></div>
+    <div class="stat-card"><small>Proposals Sent</small><strong id="stProp" style="color: var(--gold);">0</strong></div>
+    <div class="stat-card"><small>Closed / Won</small><strong id="stWon" style="color: var(--emerald);">0</strong></div>
+  </section>
+
+  <div class="layout">
+    <!-- Add Lead Form -->
+    <aside class="card">
+      <h2>+ Add New Lead</h2>
+      <form id="leadForm">
+        <div class="field">
+          <label for="cName">Client / Brand Name *</label>
+          <input id="cName" type="text" placeholder="e.g. NUS Bread by Natty Baker" required />
+        </div>
+        <div class="field">
+          <label for="cPhone">Phone / WhatsApp</label>
+          <input id="cPhone" type="text" placeholder="e.g. 09030624547" />
+        </div>
+        <div class="field">
+          <label for="cSector">Industry / Sector</label>
+          <select id="cSector">
+            <option>Agribusiness, Food &amp; Retail</option>
+            <option>Fashion, Beauty &amp; Lifestyle</option>
+            <option>Healthcare &amp; Clinics</option>
+            <option>Education &amp; Consulting</option>
+            <option>Real Estate &amp; Logistics</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cService">Services Requested</label>
+          <input id="cService" type="text" placeholder="e.g. Business Website, WhatsApp Store" />
+        </div>
+        <div class="field">
+          <label for="cValue">Estimated Value (₦)</label>
+          <input id="cValue" type="number" placeholder="e.g. 150000" />
+        </div>
+        <div class="field">
+          <label for="cStatus">Stage</label>
+          <select id="cStatus">
+            <option value="New">New</option>
+            <option value="Contacted">Contacted</option>
+            <option value="Proposal">Proposal Sent</option>
+            <option value="Won">Won</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cNotes">Notes / Goal</label>
+          <textarea id="cNotes" rows="3" placeholder="Brief summary, deadline, follow-up date..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%;">Save Lead to CRM</button>
+      </form>
+    </aside>
+
+    <!-- Leads Table -->
+    <main class="card">
+      <div class="toolbar">
+        <input id="searchBox" type="text" placeholder="Search brand, phone, or service..." style="min-width: 240px;" />
+        <select id="filterStatus">
+          <option value="All">All Stages</option>
+          <option value="New">New</option>
+          <option value="Contacted">Contacted</option>
+          <option value="Proposal">Proposal Sent</option>
+          <option value="Won">Won</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Client / Brand</th>
+              <th>Sector &amp; Service</th>
+              <th>Value (₦)</th>
+              <th>Stage</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="leadsBody"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "vertex_crm_leads_v1";
+    let leads = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+
+    if (leads.length === 0) {
+      leads = [
+        {
+          id: Date.now() - 2000,
+          name: "NUS Bread by Natty Baker",
+          phone: "09030624547",
+          sector: "Agribusiness, Food & Retail",
+          service: "WhatsApp Ordering Store, PWA",
+          value: 250000,
+          status: "Won",
+          notes: "Full bakery ordering flow with dynamic cart."
+        },
+        {
+          id: Date.now() - 1000,
+          name: "Sample Agro Farm Desk",
+          phone: "08000000000",
+          sector: "Agribusiness, Food & Retail",
+          service: "Agrotech Advisory & Web Dashboard",
+          value: 350000,
+          status: "Proposal",
+          notes: "Follow up on yield data scope via Gmail."
+        }
+      ];
+      save();
+    }
+
+    function save() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(leads));
+      render();
+    }
+
+    function render() {
+      const q = document.getElementById("searchBox").value.toLowerCase();
+      const st = document.getElementById("filterStatus").value;
+      const body = document.getElementById("leadsBody");
+
+      const filtered = leads.filter(l => {
+        const matchText = (l.name + " " + l.phone + " " + l.service + " " + l.notes).toLowerCase().includes(q);
+        const matchSt = st === "All" || l.status === st;
+        return matchText && matchSt;
+      });
+
+      document.getElementById("stTotal").textContent = leads.length;
+      document.getElementById("stNew").textContent = leads.filter(l => l.status === "New").length;
+      document.getElementById("stProp").textContent = leads.filter(l => l.status === "Proposal").length;
+      document.getElementById("stWon").textContent = leads.filter(l => l.status === "Won").length;
+
+      if (!filtered.length) {
+        body.innerHTML = '<tr><td colspan="5" class="empty">No matching leads yet.</td></tr>';
+        return;
+      }
+
+      body.innerHTML = filtered.map(l => `
+        <tr>
+          <td>
+            <strong>${escapeHtml(l.name)}</strong><br/>
+            <span style="color:var(--muted);font-size:0.78rem;">${escapeHtml(l.phone || "No phone")}</span>
+          </td>
+          <td>
+            ${escapeHtml(l.service || "—")}<br/>
+            <span style="color:var(--muted);font-size:0.76rem;">${escapeHtml(l.sector)}</span>
+          </td>
+          <td>${l.value ? "₦" + Number(l.value).toLocaleString() : "—"}</td>
+          <td>
+            <select onchange="updateStatus(${l.id}, this.value)" style="background:#161F2C;color:#F8FAFC;border:1px solid rgba(255,255,255,0.12);border-radius:6px;padding:0.28rem 0.45rem;font-size:0.78rem;">
+              <option value="New" ${l.status === "New" ? "selected" : ""}>New</option>
+              <option value="Contacted" ${l.status === "Contacted" ? "selected" : ""}>Contacted</option>
+              <option value="Proposal" ${l.status === "Proposal" ? "selected" : ""}>Proposal Sent</option>
+              <option value="Won" ${l.status === "Won" ? "selected" : ""}>Won</option>
+            </select>
+          </td>
+          <td>
+            <button type="button" class="btn-danger" style="padding:0.3rem 0.55rem;font-size:0.75rem;" onclick="deleteLead(${l.id})">Delete</button>
+          </td>
+        </tr>
+      `).join("");
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[s]));
+    }
+
+    window.updateStatus = function(id, status) {
+      const lead = leads.find(l => l.id === id);
+      if (lead) { lead.status = status; save(); }
+    };
+
+    window.deleteLead = function(id) {
+      if (confirm("Remove this lead?")) {
+        leads = leads.filter(l => l.id !== id);
+        save();
+      }
+    };
+
+    document.getElementById("leadForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      leads.unshift({
+        id: Date.now(),
+        name: document.getElementById("cName").value.trim(),
+        phone: document.getElementById("cPhone").value.trim(),
+        sector: document.getElementById("cSector").value,
+        service: document.getElementById("cService").value.trim(),
+        value: Number(document.getElementById("cValue").value) || 0,
+        status: document.getElementById("cStatus").value,
+        notes: document.getElementById("cNotes").value.trim()
+      });
+      e.target.reset();
+      save();
+    });
+
+    document.getElementById("searchBox").addEventListener("input", render);
+    document.getElementById("filterStatus").addEventListener("change", render);
+
+    document.getElementById("pasteImportBtn").addEventListener("click", () => {
+      const raw = prompt("Paste the copied brief text from your website:");
+      if (!raw) return;
+      const getVal = (label) => {
+        const m = raw.match(new RegExp(label + ":\s*(.+)", "i"));
+        return m ? m[1].trim() : "";
+      };
+      document.getElementById("cName").value = getVal("Brand");
+      document.getElementById("cService").value = getVal("Services Needed");
+      document.getElementById("cNotes").value = getVal("Goal");
+    });
+
+    document.getElementById("exportCsvBtn").addEventListener("click", () => {
+      const headers = ["Brand", "Phone", "Sector", "Services", "Value_NGN", "Status", "Notes"];
+      const rows = leads.map(l => [l.name, l.phone, l.sector, l.service, l.value, l.status, l.notes]
+        .map(v => '"' + String(v || "").replace(/"/g, '""') + '"').join(","));
+      const csv = [headers.join(","), ...rows].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "vertex_crm_leads.csv";
+      a.click();
+    });
+
+    render();
+  </script>
+</body>
+</html>
